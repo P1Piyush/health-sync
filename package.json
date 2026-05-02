@@ -1,0 +1,11 @@
+{
+  "name": "health-sync",
+  "version": "1.0.0",
+  "description": "Dashboard visualizing fitness data from Apple Health.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
